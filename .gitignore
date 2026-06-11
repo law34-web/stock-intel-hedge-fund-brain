@@ -4,3 +4,18 @@ __pycache__/
 .DS_Store
 .env
 *.log
+
+# Generated research outputs
+final_memos/
+sec_outputs/
+filing_reviews/
+filing_texts/
+investment_committee/
+institutional_reviews/
+institutional_reports/
+research_outputs/
+data_packets/
+sec_filings/
+document_outputs/
+prospectus_reviews/
+transcript_reviews/
