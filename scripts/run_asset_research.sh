@@ -33,7 +33,7 @@ if echo "$ETF_LIST" | grep -wq "$TICKER"; then
   echo ""
   echo "ETF/index research complete."
   echo "Open:"
-  echo  open final_memos"
+  echo "  open final_memos"
   echo "  open investment_committee"
 else
   echo ""
